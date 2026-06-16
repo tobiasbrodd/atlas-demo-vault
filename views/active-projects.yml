@@ -1,0 +1,12 @@
+name: Active Projects
+icon: rocket
+color: green
+sort: modified:desc
+filters:
+  all:
+    - field: type
+      op: equals
+      value: project
+    - field: status
+      op: equals
+      value: active

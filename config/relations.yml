@@ -1,0 +1,4 @@
+# Fields that contain a [[wikilink]] but are NOT relationships (§2.7 escape
+# hatch). `quote` on a project is prose that happens to mention a person.
+exclude:
+  - quote

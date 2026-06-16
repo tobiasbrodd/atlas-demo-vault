@@ -1,0 +1,7 @@
+# Declared property types refine the inspector's value-based inference.
+properties:
+  status: status
+  role: string
+  date: date
+  start_date: date
+  end_date: date
