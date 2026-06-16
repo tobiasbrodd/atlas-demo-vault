@@ -2,7 +2,7 @@
 title: Writing
 type: topic
 aliases:
-  - "[[Clear writing]]"
+  - Clear writing
 ---
 
 # Writing
