@@ -8,5 +8,4 @@ related_to:
 
 # On clear writing
 
-Write for the reader who has the least context. Short sentences, concrete nouns,
-one idea per paragraph. Part of the [[Writing]] topic.
+Write for the reader who has the least context. Short sentences, concrete nouns, one idea per paragraph. Part of the [[Writing]] topic.

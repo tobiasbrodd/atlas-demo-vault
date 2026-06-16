@@ -10,5 +10,4 @@ has:
 
 # Product
 
-Everything users touch. Owned by [[Anna Lindqvist]], with [[Ben Okafor]] leading
-engineering and [[Clara Nguyen]] on design.
+Everything users touch. Owned by [[Anna Lindqvist]], with [[Ben Okafor]] leading engineering and [[Clara Nguyen]] on design.

@@ -10,5 +10,4 @@ related_to:
 
 # Onboarding Revamp
 
-Rebuilt first-run from scratch in [[2026 Q1]]. Designed by [[Clara Nguyen]];
-findings fed the [[Retro — Q1]].
+Rebuilt first-run from scratch in [[2026 Q1]]. Designed by [[Clara Nguyen]]; findings fed the [[Retro — Q1]].

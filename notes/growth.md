@@ -8,5 +8,4 @@ has:
 
 # Growth
 
-Acquisition, activation, and revenue. Owned by [[David Persson]]. The current
-bet is the [[Pricing Experiment]].
+Acquisition, activation, and revenue. Owned by [[David Persson]]. The current bet is the [[Pricing Experiment]].

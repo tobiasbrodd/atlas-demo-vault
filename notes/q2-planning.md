@@ -11,5 +11,4 @@ related_to:
 
 # Q2 Planning
 
-Committed [[Atlas Editor]] and [[Mobile Beta]] to [[2026 Q2]]. [[Anna Lindqvist]]
-ran the session; carried two ideas over to [[2026 Q3]].
+Committed [[Atlas Editor]] and [[Mobile Beta]] to [[2026 Q2]]. [[Anna Lindqvist]] ran the session; carried two ideas over to [[2026 Q3]].

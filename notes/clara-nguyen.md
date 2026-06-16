@@ -9,5 +9,4 @@ related_to:
 
 # Clara Nguyen
 
-Designer across the product surface. Owns [[Onboarding Revamp]] and maintains
-the shared [[Design systems]] work.
+Designer across the product surface. Owns [[Onboarding Revamp]] and maintains the shared [[Design systems]] work.

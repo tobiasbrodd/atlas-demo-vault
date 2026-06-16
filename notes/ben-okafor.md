@@ -8,5 +8,4 @@ related_to:
 
 # Ben Okafor
 
-Engineering lead. Owns [[Mobile Beta]] and reviews the architecture behind
-[[Atlas Editor]]. Cares a lot about [[Local-first]] design.
+Engineering lead. Owns [[Mobile Beta]] and reviews the architecture behind [[Atlas Editor]]. Cares a lot about [[Local-first]] design.

@@ -8,5 +8,4 @@ _plural: Topics
 
 # Topic
 
-An evergreen subject that notes cluster around. A topic links down to the notes
-that explore it.
+An evergreen subject that notes cluster around. A topic links down to the notes that explore it.

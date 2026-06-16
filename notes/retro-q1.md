@@ -9,5 +9,4 @@ related_to:
 
 # Retro — Q1
 
-What went well, what didn't, across [[2026 Q1]]. [[Onboarding Revamp]] shipped on
-time; the [[Pricing Experiment]] was inconclusive and wants a rerun.
+What went well, what didn't, across [[2026 Q1]]. [[Onboarding Revamp]] shipped on time; the [[Pricing Experiment]] was inconclusive and wants a rerun.

@@ -11,5 +11,4 @@ related_to:
 
 # Weekly Sync 2026-02-03
 
-Status round on [[Onboarding Revamp]]. [[Clara Nguyen]] demoed the new flow;
-[[Ben Okafor]] flagged a perf regression to chase before [[2026 Q2]].
+Status round on [[Onboarding Revamp]]. [[Clara Nguyen]] demoed the new flow; [[Ben Okafor]] flagged a perf regression to chase before [[2026 Q2]].
